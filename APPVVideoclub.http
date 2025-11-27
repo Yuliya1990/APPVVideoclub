@@ -1,0 +1,6 @@
+@APPVVideoclub_HostAddress = http://localhost:5211
+
+GET {{APPVVideoclub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
